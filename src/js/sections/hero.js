@@ -11,7 +11,7 @@ function loadCSS(href) {
 
 export function initHero() {
   // Load the CSS for the hero section
-  loadCSS('./src/css/hero.css');
+  loadCSS('/css/hero.css');
 
   // Initialize any animations or JavaScript functionality for the hero section
   // Register GSAP plugins
