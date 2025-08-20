@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href="/src/css/global.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite App</title>
+  </head>
+  <body>
+
+    <!-- Placeholder for dynamic content -->
+    <div id="app"></div>
+
+    <!-- Hero Template -->
+    <template id="hero-template">
+      <section id="hero" class="section">
+        <!-- Header Navigation -->
+        <header class="header">
+            <div class="logo-left">REDUCE</div>
+            <nav class="nav-center">
+                <ul>
+                    <li>FOCUS</li>
+                    <li>CLARITY</li>
+                    <li>SIMPLIFY</li>
+                    <li>TRUTH</li>
+                </ul>
+            </nav>
+            <div class="nav-right">+GET IN TOUCH</div>
+        </header>
+
+        <!-- Preloader with Image Animation -->
+        <div class="preloader">
+            <div class="preloader-content">
+                <div class="image-container">
+                    <div id="image-0" class="image-wrapper">
+                        <img src="https://cdn.cosmos.so/ba43fd09-9ef5-4a1d-ab3f-08c5d9b431e7?format=jpeg"
+                            alt="Preloader Image 1">
+                    </div>
+                    <div id="image-20" class="image-wrapper">
+                        <img src="https://cdn.cosmos.so/b3f1a383-b764-4924-a179-684d6d666f15?format=jpeg"
+                            alt="Preloader Image 2">
+                    </div>
+                    <div id="image-60" class="image-wrapper">
+                        <img src="https://cdn.cosmos.so/4bb5a80c-ed91-4eab-ade4-5e80c0e0fb3f?format=jpeg"
+                            alt="Preloader Image 3">
+                    </div>
+                    <div id="image-80" class="image-wrapper">
+                        <img src="https://cdn.cosmos.so/c0cf71c1-3bf3-4c9e-ae9e-ba561e98b46d?format=jpeg"
+                            alt="Preloader Image 4">
+                    </div>
+                    <div id="image-100" class="image-wrapper">
+                        <img src="https://cdn.cosmos.so/8565adbe-3d0f-497f-b2a9-ba3ea59f66ff?format=jpeg"
+                            alt="Preloader Image 5">
+                    </div>
+                </div>
+                <div class="preloader-percentage">0</div>
+            </div>
+        </div>
+
+        <!-- Text Lines Container (Preloader) -->
+        <div class="text-container">
+            <div class="text-line">Quality You Trust.</div>
+            <div class="text-line">Flavor Made Fresh.</div>
+            <div class="text-line">Taste You Crave.</div>
+            <div class="text-line">Served with Pride.</div>
+            <div class="text-line">Goodness in Every Bite.</div>
+            <div class="text-line">Delicious by Design.</div>
+            <div class="text-line">Crafted with Passion.</div>
+            <div class="text-line">Fresh Every Time.</div>
+        </div>
+
+        <!-- Text Lines Container (Final) -->
+        <div class="text-container-final">
+            <div class="text-line-final">Flavor You Feel.</div>
+            <div class="text-line-final">Baked with Care.</div>
+            <div class="text-line-final">Delight in Every Cup.</div>
+            <div class="text-line-final">Always Hot, Always Fresh.</div>
+            <div class="text-line-final">Served with Soul.</div>
+            <div class="text-line-final">Coffee You Crave.</div>
+            <div class="text-line-final">Made by Moments.</div>
+            <div class="text-line-final">Eat Well, Feel Good.</div>
+        </div>
+
+        <!-- Hero Text (Big Title) -->
+        <div class="big-title">
+            <div class="title-line"><span>TASTE</span></div>
+            <div class="title-line"><span>WITHOUT</span></div>
+            <div class="title-line"><span>COMPROMISE</span></div>
+        </div>
+
+        <!-- Restart Button -->
+        <button class="restart-btn">
+            <div class="dot-container">
+                <!-- Initial 4 dots -->
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+
+                <!-- Additional 4 dots (hidden initially) -->
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+
+                <!-- Center dot (hidden initially) -->
+                <div class="center-dot"></div>
+            </div>
+        </button>
+      </section>
+    </template>
+
+    <script type="module" src="./src/js/main.js"></script>
+  </body>
+</html>
